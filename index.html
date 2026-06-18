@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love ❤️</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff4d6d,#c9184a);
+    overflow:hidden;
+    font-family:"Myanmar Text",sans-serif;
+}
+
+.container{
+    width:90%;
+    max-width:700px;
+    text-align:center;
+    color:white;
+}
+
+.line{
+    opacity:0;
+    transform:translateY(30px);
+    animation:fadeIn 2s forwards;
+    font-size:28px;
+    margin:25px 0;
+    text-shadow:0 0 10px rgba(255,255,255,.5);
+}
+
+.line:nth-child(1){animation-delay:1s;}
+.line:nth-child(2){animation-delay:5s;}
+.line:nth-child(3){animation-delay:9s;}
+.line:nth-child(4){animation-delay:13s;}
+.line:nth-child(5){animation-delay:17s;}
+.line:nth-child(6){animation-delay:21s;}
+
+@keyframes fadeIn{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.heart{
+    position:absolute;
+    color:#fff;
+    animation:float 8s linear infinite;
+    opacity:.7;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-100px);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="line">💖 ချစ်ရေ...</div>
+
+    <div class="line">
+        မောင်က ၃ နှစ်ပြည့် အမှတ်တရနေ့လေးကို
+        မေ့သွားတာအတွက် မောင်တောင်းပန်ပါတယ်
+        ချစ်ရယ်... 🥺
+    </div>
+
+    <div class="line">
+        နောက်ကို လုံးဝ မဖြစ်စေရဘူးလေနော်... ✨
+    </div>
+
+    <div class="line">
+        မောင်က ချစ်ကို ပိုပိုပြီး ချစ်ပါတယ်
+        ချစ်ရေ... ❤️
+    </div>
+
+    <div class="line">
+        ၃ နှစ်တာ အမှတ်တရတွေအတွက်
+        ကျေးဇူးတင်ပါတယ်... 🌹
+    </div>
+
+    <div class="line">
+        ❤️ Happy 3 Years and 3 Day Anniversary ❤️
+    </div>
+</div>
+
+<script>
+function createHeart(){
+    const heart=document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="❤️";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(20+Math.random()*30)+"px";
+    heart.style.animationDuration=(5+Math.random()*5)+"s";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },10000);
+}
+
+setInterval(createHeart,400);
+</script>
+
+</body>
+</html>
